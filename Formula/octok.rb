@@ -2,28 +2,28 @@
 class Octok < Formula
   desc "Run the same git operation on every repository of a project"
   homepage "https://github.com/whiitex/octotask"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/whiitex/octotask/releases/download/v0.1.0/octok-aarch64-apple-darwin.tar.gz"
-      sha256 "d6a9d5b855f15a8deef908567c58568a41d59dfcdc084bcc7cd4a59e4be9e445"
+      url "https://github.com/whiitex/octotask/releases/download/v0.2.0/octok-aarch64-apple-darwin.tar.gz"
+      sha256 "871bf836b9debcb99a6b8295cb61dcfb7a84f33fce162a872261c2d0d3db5b93"
     end
     on_intel do
-      url "https://github.com/whiitex/octotask/releases/download/v0.1.0/octok-x86_64-apple-darwin.tar.gz"
-      sha256 "ee75448bf9fc489fb76a10f6fb3df20e9dc81d303b596462be360821c5889389"
+      url "https://github.com/whiitex/octotask/releases/download/v0.2.0/octok-x86_64-apple-darwin.tar.gz"
+      sha256 "1654cf428a413a654ddc0808c266f9bdcd6470499305520427b96397865d3ec8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/whiitex/octotask/releases/download/v0.1.0/octok-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "f61136e9b5cb8ac2b4ee4d56aecf9103cbe55373e11f0d859d7ed54323bee0a1"
+      url "https://github.com/whiitex/octotask/releases/download/v0.2.0/octok-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "cbc416cb2828d3def1f8d96b4a34f6a05f56a1fd0e8e83f21b84cd05020bb8d7"
     end
     on_intel do
-      url "https://github.com/whiitex/octotask/releases/download/v0.1.0/octok-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "70975691be221a8433f5764235e66e643481d0df5bc376599c84ba73d4a44fff"
+      url "https://github.com/whiitex/octotask/releases/download/v0.2.0/octok-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6297923e4859ce483edba3b7af58cffa75f03983028007f277a616dd7fca272a"
     end
   end
 
